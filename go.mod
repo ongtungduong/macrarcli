@@ -5,5 +5,5 @@ go 1.26.10
 require (
 	github.com/nwaples/rardecode/v2 v2.4.6
 	golang.org/x/sys v0.51.0
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 )
